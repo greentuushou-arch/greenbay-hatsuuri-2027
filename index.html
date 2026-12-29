@@ -53,6 +53,18 @@ main{max-width:650px;margin:0 auto;background:#fff;overflow-x:clip}
 .fv{position:relative;background:var(--red)}
 .fv svg{display:block;width:100%;height:auto}
 #fx{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.p14{background:linear-gradient(115deg,#f3d88f,#fff3cd 45%,#ecc566);text-align:center;padding:26px 16px 24px;container-type:inline-size}
+.p14 .t{display:inline-block;background:var(--ink);color:#fff;font-weight:700;font-size:clamp(19px,6cqw,34px);line-height:1.3;padding:8px 18px;border-radius:8px}
+.p14 .t b{font:600 1.25em/1 "Jost",sans-serif;color:#ffe08a;margin:0 .06em}.p14 .t .nw{margin-left:.3em}
+.p14 h2{font-size:clamp(22px,7.3cqw,44px);margin-top:14px;white-space:nowrap}
+.p14 .v{display:flex;justify-content:center;align-items:baseline;color:var(--red);font-weight:700;font-size:21cqw;line-height:1;margin:.12em 0 .16em}
+.p14 .v b{font:600 2.5em/.76 "Jost",sans-serif;letter-spacing:-.05em;margin-right:.06em}
+.p14 .f{display:flex;justify-content:center;align-items:center;gap:8px;font-weight:700;font-size:clamp(15px,4.4cqw,24px);line-height:1.3;white-space:nowrap}
+.p14 .f span{border-bottom:2px solid var(--red);padding-bottom:3px}.p14 .f b{color:var(--red);font-size:1.35em;margin-left:.15em}.p14 .f i{font-style:normal;font-size:1.3em}
+.p14 .btn{margin-top:20px;font-size:clamp(19px,5.6cqw,26px);padding:18px 8px}
+.p14 .c{font-weight:700;font-size:16px;margin-top:12px}.p14 .c b{font:600 28px/1 "Jost",sans-serif;margin:0 2px 0 6px;font-variant-numeric:tabular-nums}
+.p14 .s{font-size:14px;line-height:1.7;color:#4a3d2c;margin-top:8px;text-wrap:balance;word-break:auto-phrase}
+.w14{font-weight:700;color:var(--red)}.w14 a{text-decoration:underline}
 .pu{display:block;background:#fff;padding-bottom:14px}.pu img{width:100%}
 .pu span{display:block;margin:14px 16px 0;padding:14px 8px;border-radius:10px;background:var(--red);color:#fff;text-align:center;font-weight:700;font-size:18px;line-height:1.4;transition:filter .2s}.pu:hover span{filter:brightness(1.08)}
 .im{width:100%}
@@ -196,7 +208,7 @@ footer .btn{margin:24px 0 28px}
 .rail{display:none}
 
 @media(min-width:600px){
- .pu{padding-bottom:18px}.pu span{margin:18px 28px 0;font-size:22px}
+ .p14{padding:32px 28px 28px} .pu{padding-bottom:18px}.pu span{margin:18px 28px 0;font-size:22px}
  .sec{padding:60px 28px}.promo{padding:26px 28px 30px}.offers{padding:0 28px 34px;gap:16px}
  .card{padding:24px 22px 22px}.head{gap:26px}
  .tk{grid-template-columns:96px 1fr 128px}.tk .q b{font-size:46px}.tk .q span{font-size:22px}.tk .q{font-size:17px}
@@ -225,7 +237,8 @@ footer .btn{margin:24px 0 28px}
 <select id="pvs" style="font-size:16px;padding:6px 8px;margin-left:6px;border-radius:6px;max-width:100%">
 <option value="">いまの日時</option>
 <option value="2026-12-31T12:00">12/31（公開前）</option>
-<option value="2027-01-01T10:00" selected>1/1（元旦）</option>
+<option value="2027-01-01T08:00" selected>1/1 朝9:59まで（14倍）</option>
+<option value="2027-01-01T10:00">1/1 朝10:00から</option>
 <option value="2027-01-02T10:00">1/2（3日間限定）</option>
 <option value="2027-01-04T10:00">1/4 昼</option>
 <option value="2027-01-04T21:00">1/4 夜（28時間限定）</option>
@@ -297,14 +310,24 @@ footer .btn{margin:24px 0 28px}
 <canvas id="fx" aria-hidden="true"></canvas>
 </div>
 
+<section class="p14" id="p14" data-from="2027-01-01T00:00" data-until="2027-01-01T10:00">
+  <p class="t">元旦<span class="nw"><b>0:00</b>〜朝<b>9:59</b>だけ</span></p>
+  <h2>エントリーで全品ポイント</h2>
+  <p class="v"><b>14</b>倍</p>
+  <p class="f"><span>エントリーで<b>10倍</b></span><i>＋</i><span>お店から<b>5倍</b></span></p>
+  <a class="btn" href="https://event.rakuten.co.jp/incentive/ichiba/henbai/monthly/2026120110x/" target="_blank" rel="noopener">ポイント10倍にエントリーする</a>
+  <p class="c" id="cd14"></p>
+  <p class="s">どちらにも含まれる通常ポイント1倍の重なりを引いて、<span class="nw">合計14倍です。</span>エントリー特典のポイントには上限があります。</p>
+</section>
 <a class="pu" data-until="2027-01-04T00:00" href="https://event.rakuten.co.jp/newyear/campaign/pointup/" target="_blank" rel="noopener">
   <img src="img/pointup.jpg" width="1080" height="210" alt="楽天 新春ポイントアップ祭 全ショップ対象 エントリーでポイント最大43.5倍 2027年1月1日（金）00:00〜1月3日（日）23:59">
-  <span>お買い物の前にエントリーする</span>
+  <span>ポイントアップ祭にエントリーする</span>
 </a>
 <img class="im" src="img/image15.webp" width="1300" height="750" alt="スプーンからとろりと落ちるマヌカハニーと、UMF15+の瓶">
 <div class="promo" id="promo"></div>
 <div class="offers">
-  <a href="#point" data-until="2027-01-02T00:00"><span>1/1（金）だけ</span><span>全品ポイント</span><span class="v"><b>5</b>倍</span></a>
+  <a href="#p14" data-from="2027-01-01T00:00" data-until="2027-01-01T10:00"><span>朝9:59まで</span><span>エントリーで全品</span><span class="v"><b>14</b>倍</span></a>
+  <a href="#point" data-hide14 data-until="2027-01-02T00:00"><span>1/1（金）だけ</span><span>全品ポイント</span><span class="v"><b>5</b>倍</span></a>
   <a href="#teiki" data-from="2027-01-02T00:00"><span>定期便なら</span><span>いつでも最大</span><span class="v"><b>32</b>%OFF</span></a>
   <a href="#price"><span>UMF10+・15+・20+</span><span>値下げ 最大</span><span class="v s"><b>2,000</b>円</span></a>
 </div>
@@ -347,6 +370,7 @@ footer .btn{margin:24px 0 28px}
     <p class="lead" style="margin-bottom:0">1/1（金）0:00〜23:59だけ</p>
     <p class="v">全品ポイント<b>5</b>倍</p>
     <p>お店の企画です。エントリーはいりません。</p>
+    <p class="w14" data-from="2027-01-01T00:00" data-until="2027-01-01T10:00">朝9:59までは、<a href="https://event.rakuten.co.jp/incentive/ichiba/henbai/monthly/2026120110x/" target="_blank" rel="noopener">エントリー</a>で合計14倍です。</p>
   </div>
   <p class="lead" style="margin:26px 0 0;font-weight:700">楽天市場の企画は、お買い物の前にエントリーを。</p>
   <div class="ev" data-until="2027-01-04T00:00">
@@ -434,7 +458,7 @@ var DATA = {"price":{"10":[4930,3880],"15":[5980,4980],"20":[9480,7480],"8":[398
   var q = location.search.match(/now=([\dT:-]+)/);
   setNow(q ? q[1] : window.PREVIEW_NOW || "");
   var now = function(){ return Date.now() + offset; };
-  var START = T("2027-01-01T00:00"), END = T("2027-01-09T20:00"), MONTH = T("2027-02-01T00:00");
+  var START = T("2027-01-01T00:00"), P14 = T("2027-01-01T10:00"), MONTH = T("2027-02-01T00:00");
   var R = DATA.rounds;
   var OPEN = ' target="_blank" rel="noopener"';
 
@@ -519,16 +543,21 @@ var DATA = {"price":{"10":[4930,3880],"15":[5980,4980],"20":[9480,7480],"8":[398
   all("[data-nav]").forEach(function(e){ e.innerHTML = MENU.map(function(m){ return '<a href="' + m[0] + '">' + m[1] + '</a>'; }).join(""); });
 
   /* 日時で切り替わる部分 */
-  var timed = all("[data-from],[data-until]"), marks = [START, T("2027-01-02T00:00"), T("2027-01-06T10:00"), T("2027-01-16T00:00"), MONTH].concat(R.map(function(r){ return T(r.to); })), state = "";
+  var timed = all("[data-from],[data-until]"), marks = [START, T("2027-01-01T10:00"), T("2027-01-02T00:00"), T("2027-01-06T10:00"), T("2027-01-16T00:00"), MONTH].concat(R.map(function(r){ return T(r.to); })), state = "";
   function tick(){
     var t = now(), key = marks.map(function(m){ return +(t >= m); }).join(""), i = current();
     if (key !== state) {
       state = key;
       timed.forEach(function(e){ var a = e.getAttribute("data-from"), b = e.getAttribute("data-until"); e.hidden = !!(a && t < T(a) || b && t >= T(b)); });
+      if (t >= START && t < P14) $("[data-hide14]").hidden = true;
       renderCoupon(i); renderOthers();
       all("[data-run]").forEach(function(e){ e.hidden = i < 0; });
       $("#fix span").textContent = t < START ? "クーポン 最大" : "クーポン配布中 最大";
       if (i >= 0) { all("[data-max]").forEach(function(e){ e.innerHTML = off(maxOf(R[i]).n); }); all("[data-name]").forEach(function(e){ e.innerHTML = R[i].name.replace(" ", "<br>") + "<br>最大"; }); }
+    }
+    if (t >= START && t < P14) {
+      var z = Math.floor((P14 - t) / 1000), two = function(n){ return ("0" + n).slice(-2); };
+      $("#cd14").innerHTML = "終了まで<b>" + Math.floor(z / 3600) + "</b>時間<b>" + two(Math.floor(z / 60) % 60) + "</b>分<b>" + two(z % 60) + "</b>秒";
     }
     var to, s, r = R[i], c = $("#cd");
     if (i < 0) { c.innerHTML = "1/9（土）19:59で終了しました"; return; }
