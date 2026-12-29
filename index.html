@@ -53,6 +53,8 @@ main{max-width:650px;margin:0 auto;background:#fff;overflow-x:clip}
 .fv{position:relative;background:var(--red)}
 .fv svg{display:block;width:100%;height:auto}
 #fx{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.pu{display:block;background:#fff;padding-bottom:14px}.pu img{width:100%}
+.pu span{display:block;margin:14px 16px 0;padding:14px 8px;border-radius:10px;background:var(--red);color:#fff;text-align:center;font-weight:700;font-size:18px;line-height:1.4;transition:filter .2s}.pu:hover span{filter:brightness(1.08)}
 .promo{background:var(--red);color:#fff;text-align:center;padding:22px 16px 26px;container-type:inline-size}
 .promo .n{font-weight:700;font-size:clamp(20px,6.2cqw,38px);line-height:1.35;color:#ffe7a8}
 .promo .m{display:flex;justify-content:center;align-items:center;gap:.08em;font-size:24cqw;line-height:1;margin:.1em 0 .1em}
@@ -193,6 +195,7 @@ footer .btn{margin:24px 0 28px}
 .rail{display:none}
 
 @media(min-width:600px){
+ .pu{padding-bottom:18px}.pu span{margin:18px 28px 0;font-size:22px}
  .sec{padding:60px 28px}.promo{padding:26px 28px 30px}.offers{padding:0 28px 34px;gap:16px}
  .card{padding:24px 22px 22px}.head{gap:26px}
  .tk{grid-template-columns:96px 1fr 128px}.tk .q b{font-size:46px}.tk .q span{font-size:22px}.tk .q{font-size:17px}
@@ -292,6 +295,10 @@ footer .btn{margin:24px 0 28px}
 <canvas id="fx" aria-hidden="true"></canvas>
 </div>
 
+<a class="pu" data-until="2027-01-04T00:00" href="https://event.rakuten.co.jp/newyear/campaign/pointup/" target="_blank" rel="noopener">
+  <img src="img/pointup.jpg" width="1080" height="210" alt="楽天 新春ポイントアップ祭 全ショップ対象 エントリーでポイント最大43.5倍 2027年1月1日（金）00:00〜1月3日（日）23:59">
+  <span>お買い物の前にエントリーする</span>
+</a>
 <div class="promo" id="promo"></div>
 <div class="offers">
   <a href="#point" data-until="2027-01-02T00:00"><span>1/1（金）だけ</span><span>全品ポイント</span><span class="v"><b>5</b>倍</span></a>
