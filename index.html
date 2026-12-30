@@ -65,6 +65,17 @@ main{max-width:650px;margin:0 auto;background:#fff;overflow-x:clip}
 .p14 .c{font-weight:700;font-size:16px;margin-top:12px}.p14 .c b{font:600 28px/1 "Jost",sans-serif;margin:0 2px 0 6px;font-variant-numeric:tabular-nums}
 .p14 .s{font-size:14px;line-height:1.7;color:#4a3d2c;margin-top:8px;text-wrap:balance;word-break:auto-phrase}
 .w14{font-weight:700;color:var(--red)}.w14 a{text-decoration:underline}
+.fuku{background:var(--red);color:#fff;text-align:center;padding:30px 16px 28px;container-type:inline-size}
+.fuku h2{color:#ffe7a8;font-size:clamp(30px,10cqw,58px);line-height:1.25;white-space:nowrap}
+.fuku .h{font-weight:700;font-size:clamp(16px,4.6cqw,24px);margin:4px 0 16px}
+.fk{display:block;background:#fff;color:var(--ink);border-radius:14px;overflow:hidden;margin-top:14px}.fk img{width:100%}
+.fb{padding:12px 12px 0}.fb div{display:flex;justify-content:center;align-items:baseline;gap:.5em;white-space:nowrap}
+.fk .k{font-weight:700;color:var(--red);font-size:clamp(16px,4.6cqw,24px);line-height:1.1}.fk .k b{font:600 1.7em/1 "Jost",sans-serif;margin-right:.05em}
+.fk h3{font-size:clamp(17px,5.2cqw,29px);line-height:1.4;white-space:nowrap}
+.fk .y{color:var(--red);font-weight:700;font-size:clamp(22px,7cqw,38px);line-height:1;white-space:nowrap;margin-top:8px}.fk .y b{font:600 2.2em/1 "Jost",sans-serif;letter-spacing:-.03em}.fk .y small{font-size:14px;margin-left:2px}
+.fk .z{padding:8px 14px 14px;font-size:clamp(15px,4.2cqw,18px);line-height:1.6;text-align:center;text-wrap:balance;word-break:auto-phrase}
+.fuku .btn{margin-top:18px}.fuku .e{font-size:16px;line-height:1.7;margin-top:12px;font-weight:500}
+@media(min-width:600px){.fuku{padding:44px 28px 40px}.fb{padding:16px 24px 0}.fk .z{padding:10px 24px 20px}}
 .pu{display:block;background:#fff;padding-bottom:14px}.pu img{width:100%}
 .pu span{display:block;margin:14px 16px 0;padding:14px 8px;border-radius:10px;background:var(--red);color:#fff;text-align:center;font-weight:700;font-size:18px;line-height:1.4;transition:filter .2s}.pu:hover span{filter:brightness(1.08)}
 .im{width:100%}
@@ -319,6 +330,22 @@ footer .btn{margin:24px 0 28px}
   <p class="c" id="cd14"></p>
   <p class="s">どちらにも含まれる通常ポイント1倍の重なりを引いて、<span class="nw">合計14倍です。</span>エントリー特典のポイントには上限があります。</p>
 </section>
+<section class="fuku" id="fukubukuro" data-until="2027-01-15T10:00">
+  <h2>元旦初売りの福袋</h2>
+  <p class="h">中身がわかる、選べるマヌカハニー福袋</p>
+  <a class="fk" href="https://item.rakuten.co.jp/manuka/k15_2/" target="_blank" rel="noopener">
+    <img src="img/fuku5.webp" width="920" height="360" alt="朝のひとさじ福袋のマヌカハニー5点">
+    <div class="fb"><div><p class="k"><b>5</b>点セット</p><h3>朝のひとさじ福袋</h3></div><p class="y"><b>9,880</b>円<small>税込</small></p></div>
+    <p class="z">UMF5+の大容量1kgと、250gのマヌカハニー4点。</p>
+  </a>
+  <a class="fk" href="https://item.rakuten.co.jp/manuka/k15_2/" target="_blank" rel="noopener">
+    <img src="img/fuku11.webp" width="920" height="400" alt="まいにち健やか福袋のマヌカハニー9点とキャンディ2点">
+    <div class="fb"><div><p class="k"><b>11</b>点セット</p><h3>まいにち健やか福袋</h3></div><p class="y"><b>29,800</b>円<small>税込</small></p></div>
+    <p class="z">UMF18+・20+も入ったマヌカハニー9点と、キャンディ2点。</p>
+  </a>
+  <a class="btn gold" href="https://item.rakuten.co.jp/manuka/k15_2/" target="_blank" rel="noopener">福袋の中身を見る</a>
+  <p class="e">1/1（金）0:00〜1/15（金）9:59<br>なくなり次第終了します。</p>
+</section>
 <a class="pu" data-until="2027-01-04T00:00" href="https://event.rakuten.co.jp/newyear/campaign/pointup/" target="_blank" rel="noopener">
   <img src="img/pointup.jpg" width="1080" height="210" alt="楽天 新春ポイントアップ祭 全ショップ対象 エントリーでポイント最大43.5倍 2027年1月1日（金）00:00〜1月3日（日）23:59">
   <span>ポイントアップ祭にエントリーする</span>
@@ -448,7 +475,7 @@ var DATA = {"price":{"10":[4930,3880],"15":[5980,4980],"20":[9480,7480],"8":[398
   var SHOP = "https://item.rakuten.co.jp/manuka/";
   var CODE = {5:"gb05",8:"pm08",10:"gb10",12:"pm12",15:"gb15",16:"pm16",20:"gb20",22:"gb22"};
   var MGO = {5:83,8:180,10:261,12:354,15:512,16:573,20:826,22:968};
-  var MENU = [["#coupon","UMF10+・15+・20+クーポン"],["#price","1月からの値下げ"],["#other","ほかの商品のクーポン"],["#line","LINE・全品クーポン"],["#point","ポイント企画"],["#teiki","定期便"],["#review","レビュークーポン"]];
+  var MENU = [["#fukubukuro","元旦初売りの福袋"],["#coupon","UMF10+・15+・20+クーポン"],["#price","1月からの値下げ"],["#other","ほかの商品のクーポン"],["#line","LINE・全品クーポン"],["#point","ポイント企画"],["#teiki","定期便"],["#review","レビュークーポン"]];
   var d = document, $ = function(s){ return d.querySelector(s); }, all = function(s){ return [].slice.call(d.querySelectorAll(s)); };
   var T = function(s){ return new Date(s + ":00+09:00").getTime(); };
   var yen = function(n){ return n.toLocaleString("ja-JP"); };
@@ -542,7 +569,7 @@ var DATA = {"price":{"10":[4930,3880],"15":[5980,4980],"20":[9480,7480],"8":[398
   all("[data-nav]").forEach(function(e){ e.innerHTML = MENU.map(function(m){ return '<a href="' + m[0] + '">' + m[1] + '</a>'; }).join(""); });
 
   /* 日時で切り替わる部分 */
-  var timed = all("[data-from],[data-until]"), marks = [START, T("2027-01-01T10:00"), T("2027-01-02T00:00"), T("2027-01-06T10:00"), T("2027-01-16T00:00"), MONTH].concat(R.map(function(r){ return T(r.to); })), state = "";
+  var timed = all("[data-from],[data-until]"), marks = [START, T("2027-01-01T10:00"), T("2027-01-02T00:00"), T("2027-01-06T10:00"), T("2027-01-15T10:00"), T("2027-01-16T00:00"), MONTH].concat(R.map(function(r){ return T(r.to); })), state = "";
   function tick(){
     var t = now(), key = marks.map(function(m){ return +(t >= m); }).join(""), i = current();
     if (key !== state) {
